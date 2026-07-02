@@ -1,0 +1,380 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Клининг Мафия — профессиональная уборка квартир и домов в Санкт-Петербурге. Генеральная уборка, после ремонта, мытьё окон. Запись онлайн." />
+  <title>Клининг Мафия — уборка квартир и домов</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header" id="top">
+    <div class="header__inner container">
+      <a href="#top" class="logo">
+        <span class="logo__icon" aria-hidden="true">✦</span>
+        <span class="logo__text">Клининг <strong>Мафия</strong></span>
+      </a>
+      <nav class="nav" aria-label="Основное меню">
+        <a href="#services">Услуги</a>
+        <a href="#prices">Цены</a>
+        <a href="#booking">Запись</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <a href="#booking" class="btn btn--sm btn--gold header__cta">Заказать уборку</a>
+      <button class="burger" type="button" aria-label="Открыть меню" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="mobile-nav" hidden>
+      <a href="#services">Услуги</a>
+      <a href="#prices">Цены</a>
+      <a href="#booking">Запись</a>
+      <a href="#contacts">Контакты</a>
+    </div>
+  </header>
+
+  <main>
+   <section class="hero">
+  <!-- ФОТО ЧЕРЕЗ HTML (РАБОТАЕТ ВЕЗДЕ) -->
+  <div class="hero__image-wrapper">
+   <img src="mycleanroom.png" alt="Чистота" loading="lazy" />
+    <div class="hero__image-overlay"></div>
+  </div>
+  
+  <div class="container hero__grid">
+    <div class="hero__content">
+      <p class="badge">Санкт-Петербург и область</p>
+      <h1>Идеальная чистота<br />без компромиссов</h1>
+      <p class="hero__lead">
+        Профессиональная уборка квартир и домов: бережно, быстро и с гарантией результата.
+        Своя бригада, проверенная химия, выезд в удобное время.
+      </p>
+      <div class="hero__actions">
+        <a href="#booking" class="btn btn--primary">Оставить заявку</a>
+        <a href="#prices" class="btn btn--primary">Смотреть цены</a>
+      </div>
+      <ul class="hero__stats">
+        <li><strong>500+</strong><span>довольных клиентов</span></li>
+        <li><strong>от 2 ч</strong><span>среднее время уборки</span></li>
+        <li><strong>7 дней</strong><span>работаем без выходных</span></li>
+      </ul>
+    </div>
+    <div class="hero__card">
+      <h2>Быстрая связь</h2>
+      <p>Напишите в WhatsApp — ответим в течение 15 минут</p>
+      <div class="contact-pair">
+        <p class="contact-pair__label">Менеджер 1</p>
+        <a href="tel:+79217405277" class="phone-link">+7 (921) 740-52-77</a>
+        <div class="messenger-row">
+          <a class="msg-btn msg-btn--wa" href="https://wa.me/79217405277" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+        </div>
+      </div>
+      <div class="contact-pair">
+        <p class="contact-pair__label">Менеджер 2</p>
+        <a href="tel:+79213561912" class="phone-link">+7 (921) 356-19-12</a>
+        <div class="messenger-row">
+          <a class="msg-btn msg-btn--wa" href="https://wa.me/79213561912" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-label">Услуги</p>
+          <h2>Что мы убираем</h2>
+          <p>Подберём формат уборки под вашу задачу — от лёгкой поддерживающей до глубокой после ремонта.</p>
+        </div>
+        <div class="services-grid">
+          <article class="service-card">
+            <div class="service-card__image">
+              <img src="images/uborkakvartir.jpg" alt="Уборка квартиры" loading="lazy">
+            </div>
+            <div class="service-card__content">
+              <span class="service-card__icon">🏠</span>
+              <h3>Уборка квартир</h3>
+              <p>Студии, однушки, двушки и более — с учётом площади и состояния помещения.</p>
+            </div>
+          </article>
+          <article class="service-card">
+            <div class="service-card__image">
+              <img src="images/uborkadoma.jpg" alt="Уборка дома" loading="lazy">
+            </div>
+            <div class="service-card__content">
+              <span class="service-card__icon">🏡</span>
+              <h3>Уборка домов</h3>
+              <p>Коттеджи, таунхаусы, несколько этажей. Работаем с большими площадями.</p>
+            </div>
+          </article>
+          <article class="service-card">
+            <div class="service-card__image">
+              <img src="images/generaluborka.jpg" alt="Генеральная уборка" loading="lazy">
+            </div>
+            <div class="service-card__content">
+              <span class="service-card__icon">✨</span>
+              <h3>Генеральная уборка</h3>
+              <p>Глубокая чистка всех поверхностей, техники, санузлов и труднодоступных зон.</p>
+            </div>
+          </article>
+          <article class="service-card">
+            <div class="service-card__image">
+              <img src="images/ubposlerem.jpg" alt="Уборка после ремонта" loading="lazy">
+            </div>
+            <div class="service-card__content">
+              <span class="service-card__icon">🔧</span>
+              <h3>После ремонта</h3>
+              <p>Удаление строительной пыли, следов краски и клея, подготовка к заселению.</p>
+            </div>
+          </article>
+          <article class="service-card">
+            <div class="service-card__image">
+              <img src="images/mytyeokon.png" alt="Мытьё окон" loading="lazy">
+            </div>
+            <div class="service-card__content">
+              <span class="service-card__icon">🪟</span>
+              <h3>Мытьё окон</h3>
+              <p>Стёкла, рамы, подоконники — внутри и снаружи (по согласованию).</p>
+            </div>
+          </article>
+          <article class="service-card">
+            <div class="service-card__image">
+              <img src="images/himchistka.png" alt="Химчистка мебели" loading="lazy">
+            </div>
+            <div class="service-card__content">
+              <span class="service-card__icon">🛋️</span>
+              <h3>Химчистка мебели</h3>
+              <p>Диваны, кресла, матрасы, ковры — бережная чистка профессиональными средствами.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="prices">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-label">Прайс</p>
+          <h2>Цены на услуги</h2>
+          <p>Точная стоимость зависит от площади и степени загрязнения. Окончательную цену согласуем после заявки.</p>
+        </div>
+        <div class="prices-grid">
+          <article class="price-card">
+            <h3>Поддерживающая</h3>
+            <p class="price-card__desc">Лёгкая уборка для поддержания порядка</p>
+            <p class="price-card__from">от <span>2 500</span> ₽</p>
+            <ul>
+              <li>Пылесос и влажная уборка полов</li>
+              <li>Протирка пыли</li>
+              <li>Кухня и санузел</li>
+              <li>Вынос мусора</li>
+            </ul>
+            <a href="#booking" class="btn btn--blue price-btn" data-service="Поддерживающая уборка">Заказать</a>
+          </article>
+          <article class="price-card price-card--featured">
+            <p class="price-card__badge">Популярно</p>
+            <h3>Генеральная</h3>
+            <p class="price-card__desc">Глубокая уборка всей квартиры или дома</p>
+            <p class="price-card__from">от <span>4 500</span> ₽</p>
+            <ul>
+              <li>Всё из поддерживающей</li>
+              <li>Кухонная техника снаружи</li>
+              <li>Сантехника и плитка</li>
+              <li>Балкон / лоджия</li>
+            </ul>
+            <a href="#booking" class="btn btn--blue price-btn" data-service="Генеральная уборка">Заказать</a>
+          </article>
+          <article class="price-card">
+            <h3>После ремонта</h3>
+            <p class="price-card__desc">Удаление строительной пыли и загрязнений</p>
+            <p class="price-card__from">от <span>6 000</span> ₽</p>
+            <ul>
+              <li>Стены, полы, потолки</li>
+              <li>Окна и подоконники</li>
+              <li>Шкафы и встроенная мебель</li>
+              <li>Финальная полировка</li>
+            </ul>
+            <a href="#booking" class="btn btn--blue price-btn" data-service="Уборка после ремонта">Заказать</a>
+          </article>
+        </div>
+        <div class="extras">
+          <h3>Дополнительно</h3>
+          <table class="extras-table">
+            <tbody>
+              <tr><td>Мытьё окон (стандартное окно)</td><td>от 500 ₽</td>
+              </tr>
+              <tr><td>Химчистка дивана (2-местный)</td>
+              <td>от 2 000 ₽</td>
+              </tr>
+              <tr><td>Химчистка ковра (до 4 м²)</td>
+              <td>от 800 ₽</td>
+              </tr>
+              <tr><td>Уборка холодильника внутри</td>
+              <td>от 600 ₽</td>
+              </tr>
+              <tr><td>Уборка духовки внутри</td>
+              <td>от 700 ₽</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container benefits">
+        <div class="section-head section-head--left">
+          <p class="section-label">Почему мы</p>
+          <h2>Клининг Мафия — это надёжно</h2>
+        </div>
+        <ul class="benefits-list">
+          <li>
+            <strong>Своя бригада</strong>
+            <span>Без посредников — отвечаем за качество лично</span>
+          </li>
+          <li>
+            <strong>Безопасная химия</strong>
+            <span>Профессиональные средства, безопасные для детей и животных</span>
+          </li>
+          <li>
+            <strong>Фиксированная смета</strong>
+            <span>Цену согласуем до начала работ — без скрытых доплат</span>
+          </li>
+          <li>
+            <strong>Удобное время</strong>
+            <span>Утро, день или вечер — подстроимся под ваш график</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="booking">
+      <div class="container booking">
+        <div class="booking__info">
+          <p class="section-label">Запись</p>
+          <h2>Оставьте заявку</h2>
+          <p>Заполните форму — мы свяжемся с вами для подтверждения даты и цены.</p>
+          <div class="booking__phones">
+            <div>
+              <span>Телефон 1</span>
+              <a href="tel:+79217405277">+7 (921) 740-52-77</a>
+            </div>
+            <div>
+              <span>Телефон 2</span>
+              <a href="tel:+79213561912">+7 (921) 356-19-12</a>
+            </div>
+          </div>
+        </div>
+        <form class="booking-form" id="bookingForm" novalidate>
+          <label>
+            Ваше имя
+            <input type="text" name="name" required placeholder="Как к вам обращаться?" autocomplete="name" />
+          </label>
+          <label>
+            Телефон
+            <input type="tel" name="phone" required placeholder="+7 921 000-00-00" autocomplete="tel" />
+          </label>
+          <label>
+            Услуга
+            <select name="service" required id="serviceSelect">
+              <option value="">Выберите услугу</option>
+              <option>Поддерживающая уборка</option>
+              <option>Генеральная уборка</option>
+              <option>Уборка после ремонта</option>
+              <option>Уборка дома</option>
+              <option>Мытьё окон</option>
+              <option>Химчистка мебели</option>
+              <option>Другое</option>
+            </select>
+          </label>
+          <label>
+            Адрес
+            <input type="text" name="address" placeholder="Район, улица, дом" />
+          </label>
+          <label>
+            Желаемая дата
+            <input type="date" name="date" />
+          </label>
+          <label class="full">
+            Комментарий
+            <textarea name="comment" rows="3" placeholder="Площадь, этаж, особые пожелания"></textarea>
+          </label>
+          <fieldset class="full messenger-choice">
+            <legend>Куда отправить заявку</legend>
+            <label class="radio-card">
+              <input type="radio" name="manager" value="1" checked />
+              <span>
+                <strong>+7 (921) 740-52-77</strong>
+                <small>Менеджер 1</small>
+              </span>
+            </label>
+            <label class="radio-card">
+              <input type="radio" name="manager" value="2" />
+              <span>
+                <strong>+7 (921) 356-19-12</strong>
+                <small>Менеджер 2</small>
+              </span>
+            </label>
+          </fieldset>
+          <button type="submit" class="btn btn--primary full btn--submit-blue">Отправить заявку</button>
+          <div class="form-security full">
+            <div class="security-item">
+              <span class="security-icon">🔒</span>
+              <span>Ваши данные защищены</span>
+            </div>
+            <div class="security-item">
+              <span class="security-icon">🛡️</span>
+              <span>SSL-шифрование</span>
+            </div>
+            <div class="security-item">
+              <span class="security-icon">✅</span>
+              <span>Политика конфиденциальности</span>
+            </div>
+          </div>
+          <p class="form-note full">Нажимая кнопку, вы соглашаетесь с политикой конфиденциальности и даёте согласие на обработку данных.</p>
+        </form>
+      </div>
+    </section>
+
+    <section class="section" id="contacts">
+      <div class="container contacts-block">
+        <div class="section-head">
+          <p class="section-label">Контакты</p>
+          <h2>Свяжитесь с нами</h2>
+        </div>
+        <div class="contacts-grid">
+          <article class="contact-block">
+            <h3>Менеджер 1</h3>
+            <a href="tel:+79217405277" class="phone-big">+7 (921) 740-52-77</a>
+            <div class="messenger-row messenger-row--lg">
+              <a class="msg-btn msg-btn--wa" href="https://wa.me/79217405277" target="_blank" rel="noopener noreferrer">Написать в WhatsApp</a>
+            </div>
+          </article>
+          <article class="contact-block">
+            <h3>Менеджер 2</h3>
+            <a href="tel:+79213561912" class="phone-big">+7 (921) 356-19-12</a>
+            <div class="messenger-row messenger-row--lg">
+              <a class="msg-btn msg-btn--wa" href="https://wa.me/79213561912" target="_blank" rel="noopener noreferrer">Написать в WhatsApp</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p class="footer__brand">© 2026 Клининг Мафия. Уборка квартир и домов.</p>
+      <a href="#top" class="footer__up" id="footerUp">Наверх ↑</a>
+    </div>
+  </footer>
+
+  <a href="#booking" class="float-cta" aria-label="Заказать уборку">Заявка</a>
+
+  <script src="script.js"></script>
+</body>
+</html>
